@@ -1,0 +1,44 @@
+# ===== JARVIS — everything Jarvis knows about you =====
+# Copy this file to profile.yaml and fill it in. Restart Jarvis after editing.
+
+name: ""                 # your name
+call_me: "Sir"           # what Jarvis calls you
+age:
+occupation: ""           # e.g. "Computer science student"
+
+# Prayer times (5 daily namaz)
+city: ""                 # e.g. "Lahore"
+country: ""              # e.g. "Pakistan"
+asr_method: hanafi       # hanafi | shafi
+prayer_calc_method: 1    # 1 = Karachi (University of Islamic Sciences). See aladhan.com/calculation-methods
+
+# Your day
+wake_time: "06:30"       # morning briefing happens at this time
+sleep_time: "23:30"      # night review happens 30 minutes before this
+
+hobbies:
+  - ""
+
+goals:
+  - ""
+
+# Things you do every day (or on some days). Jarvis reminds you at the time,
+# then asks 1 hour later whether you did it (set follow_up: false to skip that).
+daily_tasks:
+  - time: "07:00"
+    task: "Quran recitation"
+  - time: "18:00"
+    task: "Gym / exercise"
+    days: [mon, wed, fri]
+  - time: "22:00"
+    task: "Plan tomorrow"
+    follow_up: false
+
+about_me: |
+  Write anything you want Jarvis to know about you here.
+
+# Your usernames (used to open your profile pages)
+social:
+  instagram: ""
+  twitter: ""
+  linkedin: ""   # the part after linkedin.com/in/
